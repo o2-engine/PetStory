@@ -1,7 +1,7 @@
 #include "o2/stdafx.h"
 #include "Level/GameFieldBorder.h"
 
-#include "3rdPartyLibs/CDT/include/CDT.h"
+#include "3rdPartyLibs/CDT/CDT/include/CDT.h"
 #include "o2/Assets/Assets.h"
 #include "o2/Render/Render.h"
 #include "o2/Scene/Actor.h"
